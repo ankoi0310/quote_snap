@@ -1,0 +1,38 @@
+name: quote_snap
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  cupertino_icons: ^1.0.9
+  flutter:
+    sdk: flutter
+  equatable: ^2.0.8
+  get_it: ^9.2.1
+  flutter_bloc: ^9.1.1
+  supabase_flutter: ^2.12.2
+  fpdart: ^1.2.0
+  google_fonts: ^8.0.2
+  go_router: ^17.2.1
+  intl: ^0.20.2
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  build_runner:
+  flutter_gen_runner:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^10.2.0
+
+flutter_gen:
+  output: lib/config/gen/
+  line_length: 80
+  integrations:
+    flutter_svg: true
+
+flutter:
+  uses-material-design: true
